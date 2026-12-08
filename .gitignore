@@ -1,1 +1,7 @@
-init
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.skilldock/
+

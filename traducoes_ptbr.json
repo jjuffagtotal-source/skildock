@@ -1,0 +1,98 @@
+{
+  "versao": 2,
+  "nota": "Resumos em pt-BR para o tooltip do SkillDock. O hash identifica a versão traduzida: se a skill mudar, o tooltip avisa que a tradução é de uma versão anterior.",
+  "skills": {
+    "agent-orchestration-guide": {
+      "hash": "53cec5bc",
+      "resumo": "Guia para escolher e operar execução paralela no Claude Code: quando usar subagentes, forks, workflows ou times — e como conduzir, observar e retomar cada um."
+    },
+    "agent-self-awareness": {
+      "hash": "473cad82",
+      "resumo": "Como o agente deve raciocinar sobre o que tem, o que pode fazer, o que delegar e como verificar sem supor. Ler antes de qualquer tarefa autônoma não trivial."
+    },
+    "ai-visibility": {
+      "hash": "f561d02e",
+      "resumo": "Mede a visibilidade real da marca nos motores de IA (ChatGPT, Perplexity, Claude, Gemini) a partir do tráfego do GA4, em vez de amostrar prompts."
+    },
+    "backlink-check": {
+      "hash": "09b83280",
+      "resumo": "Perfil de backlinks de um domínio: quem aponta, autoridade, âncoras, links ganhos e perdidos, e comparação lado a lado com o concorrente."
+    },
+    "brain-dump": {
+      "hash": "bd09f586",
+      "resumo": "Transforma pensamentos soltos em notas estruturadas do Obsidian, com tarefas, ideias, pensamentos e emoções."
+    },
+    "claude-power": {
+      "hash": "d4ef55fb",
+      "resumo": "Recursos nativos do Claude Code que quase ninguém descobre, com tabela de escolha rápida e atalhos para os arquivos de referência."
+    },
+    "competitor-gap": {
+      "hash": "f053e09a",
+      "resumo": "Encontra palavras-chave que o concorrente ranqueia e o teu site não — a lacuna de conteúdo, priorizada por volume e chance real de ganhar."
+    },
+    "content-brief": {
+      "hash": "7cc1c378",
+      "resumo": "Briefing de conteúdo guiado pela SERP para uma palavra-chave: o que ranqueia, o que cobrir, títulos, perguntas e links internos."
+    },
+    "find-skills": {
+      "hash": "b1460085",
+      "resumo": "Ajuda a descobrir e instalar skills quando o agente ainda não tem a capacidade que o usuário está pedindo."
+    },
+    "graphify": {
+      "hash": "90589096",
+      "resumo": "Converte qualquer entrada (código, documentos, papers, imagens, vídeos) num grafo de conhecimento consultável; responde perguntas sobre arquitetura e relações do projeto."
+    },
+    "hyperframes": {
+      "hash": "7f0fee2e",
+      "resumo": "Criar, editar, animar e renderizar vídeo com HyperFrames (HTML vira vídeo): filmes de lançamento, explicadores, clipes verticais, títulos e legendas."
+    },
+    "hyperframes-cli": {
+      "hash": "d6972257",
+      "resumo": "Linha de comando do HyperFrames: montar projeto, conferir frames, editar timeline, pré-visualizar, renderizar, compartilhar e recuperar de falhas."
+    },
+    "hyperframes-registry": {
+      "hash": "a032ccc5",
+      "resumo": "Cerca de 450 blocos e componentes prontos do HyperFrames (transições, títulos, legendas, gráficos, mapas, 3D) editáveis como código."
+    },
+    "keyword-research": {
+      "hash": "b9e268d8",
+      "resumo": "Pesquisa de palavras-chave a partir de um tema: ideias, volume e CPC reais do Google, intenção, dificuldade e agrupamento num plano."
+    },
+    "media-use": {
+      "hash": "aa115dc7",
+      "resumo": "Obtém ou cria qualquer mídia para um vídeo HyperFrames: música, efeitos, imagens, ícones, logos, narração, avatar, transcrição e correção de cor."
+    },
+    "moneyprinterturbo-video": {
+      "hash": "f1f7c96b",
+      "resumo": "Cria o vídeo final a partir de tema, título, ideia ou roteiro com o MoneyPrinterTurbo — curtos, narrados, educativos, marketing e estoque."
+    },
+    "rank-tracking": {
+      "hash": "9042455d",
+      "resumo": "Acompanha posições no Google entre dois períodos com dados reais do Search Console, sem assinatura de ferramenta."
+    },
+    "reverse-any-video": {
+      "hash": "233fe054",
+      "resumo": "Reconstrói qualquer vídeo como projeto HyperFrames editável, conferindo quadro a quadro com o original."
+    },
+    "seo-audit": {
+      "hash": "015a6735",
+      "resumo": "Auditoria de SEO completa com dados reais do Search Console e GA4: indexação, anomalias de CTR, páginas em queda e palavras-chave quase no topo."
+    },
+    "seo-vs-ads": {
+      "hash": "6a0d3a4d",
+      "resumo": "Mostra onde o dinheiro escorre entre anúncios e SEO: consultas que você paga mesmo já ranqueando de graça, e as que pagam sem cobertura orgânica."
+    },
+    "skill-router": {
+      "hash": "0b8d2c11",
+      "resumo": "Índice em árvore das skills congeladas: mostra categorias e ativa sob demanda a capacidade que falta."
+    },
+    "style-sampling": {
+      "hash": "3e5c1f7a",
+      "resumo": "Faz um episódio novo num estilo de vídeo já comprovado (Collage, Finance, Science, 3D Brand, 3D True Crime) sobre o tema do usuário."
+    },
+    "youtube-postmortem": {
+      "hash": "a1f0c2d3",
+      "resumo": "Perfil de público e regras do canal Post Mortem: usar ao escrever roteiros, títulos, ganchos e ao planejar episódios e Shorts."
+    }
+  }
+}
